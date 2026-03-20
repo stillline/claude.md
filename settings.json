@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo tee:*)",
+      "Bash(sudo reboot:*)",
+      "Bash(sudo journalctl:*)"
+    ],
+    "defaultMode": "acceptEdits"
+  },
+  "fastMode": true,
+  "alwaysThinkingEnabled": false
+}
